@@ -14,11 +14,6 @@ Site institucional de página única (one-page), com seções de serviços, traj
 - CSS3 (puro, sem frameworks)
 - Google Fonts: Playfair Display + DM Sans
 
-## Identidade visual
-
-- Paleta de cores: tons de verde-sálvia e verde-azulado (sage/teal)
-- Logo: broto de três folhas (SVG), também usado como favicon
-
 ## Como visualizar
 
 Basta abrir o arquivo `index.html` em qualquer navegador.
