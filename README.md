@@ -1,4 +1,4 @@
-# Site - Ps. Melissa Friedemann
+# Site - Ps. Melissa 
 
 Landing page desenvolvida para a psicóloga Melissa Friedemann, atendendo em Providencia, Chile.
 
